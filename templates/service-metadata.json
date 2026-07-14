@@ -1,0 +1,6 @@
+{
+  "service_tier": "tier-2",
+  "owning_team": "platform-engineering",
+  "lifecycle": "production",
+  "language": "python"
+}
